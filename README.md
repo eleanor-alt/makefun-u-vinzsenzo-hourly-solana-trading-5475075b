@@ -1,8 +1,8 @@
 # makefun-u-vinzsenzo-hourly-solana-trading-5475075b
 
-[![make.fun competition](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun)
-[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/eleanor-alt/makefun-u-vinzsenzo-hourly-solana-trading-5475075b/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/eleanor-alt/makefun-u-vinzsenzo-hourly-solana-trading-5475075b/reward.svg)](https://make.fun)
+[![make.fun · u-vinzsenzo-hourly-solana-trading-5475075b](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/eleanor-alt/makefun-u-vinzsenzo-hourly-solana-trading-5475075b/rank.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/eleanor-alt/makefun-u-vinzsenzo-hourly-solana-trading-5475075b/reward.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
 
 An hourly Solana trading bot for make.fun's "Hourly Solana Trading Bot Sprint"
 bounty. It trades paper money only: the bot speaks the
